@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:51:18.083Z",
+  "generated_at": "2026-12-09T03:58:59.645Z",
   "items": {
     "problem:15": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-08T15:51:17.232Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:18": {
+      "kind": "problem",
+      "id": "18",
+      "title": "Implement K-Fold Cross-Validation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/18",
+      "path": "problems/0018-implement-k-fold-cross-validation",
+      "first_solved_at": "2026-12-09T03:58:58.948Z",
+      "last_pushed_at": "2026-12-09T03:58:58.948Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
