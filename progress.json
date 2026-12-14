@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:33:53.883Z",
+  "generated_at": "2026-12-14T13:43:14.671Z",
   "items": {
     "problem:15": {
       "kind": "problem",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-12-14T13:33:52.299Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:64": {
+      "kind": "problem",
+      "id": "64",
+      "title": "Implement Gini Impurity Calculation for a Set of Classes",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/64",
+      "path": "problems/0064-implement-gini-impurity-calculation-for-a-set-of-classes",
+      "first_solved_at": "2026-12-14T13:43:13.553Z",
+      "last_pushed_at": "2026-12-14T13:43:13.553Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
