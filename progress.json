@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:30:23.850Z",
+  "generated_at": "2026-12-16T14:37:28.527Z",
   "items": {
     "problem:15": {
       "kind": "problem",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2026-12-16T14:30:21.140Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-12-16T14:37:27.790Z",
+      "last_pushed_at": "2026-12-16T14:37:27.790Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
