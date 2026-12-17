@@ -8,7 +8,7 @@ def single_neuron_model(features: list[list[float]], labels: list[int], weights:
     z = X @ w + bias
     z_clipped = np.clip(z, -500, 500)
     probabilities = 1.0 / (1.0 + np.exp(-z_clipped))
-    mse = np.sum((probabilities - y) ** 2) / len(z)
+    mse = np.mean((probabilities - y) ** 2)
     probabilities = [round(float(p), 4) for p in probabilities]
     mse = round(float(mse), 4)
     return probabilities, mse
