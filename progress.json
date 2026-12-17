@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:37:28.527Z",
+  "generated_at": "2026-12-17T05:52:50.132Z",
   "items": {
     "problem:15": {
       "kind": "problem",
@@ -273,6 +273,19 @@
       "last_pushed_at": "2026-12-16T14:37:27.790Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-12-17T05:52:49.241Z",
+      "last_pushed_at": "2026-12-17T05:52:49.241Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
